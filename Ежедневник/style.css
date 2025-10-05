@@ -1,0 +1,57 @@
+html {
+    height: 100%;
+    width: 100%;
+}
+
+.content_main {
+    background-color: #BAA6BA;
+    width: 70%;
+    margin: 0 auto;
+}
+
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    color: #f1e9f1;
+    text-align: center;
+    font-style: italic;
+}
+
+.week {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.day {
+    background-color: #decede;
+    height: 520px;
+    width: 400px;
+    margin: 10px;
+}
+
+h2 {
+    text-align: center;
+    text-decoration: overline;
+}
+
+dt {
+    color: #4e464e;
+    font-weight: 600;
+    text-decoration: underline;
+    margin: auto 10px ;
+}
+
+ul {
+    color: #4e464e;
+    font-weight: 600;
+    text-decoration: underline;
+    margin: auto 10px ;
+}
+
+ol {
+    color: #4e464e;
+    font-weight: 600;
+    text-decoration: underline;
+    margin: auto 10px ;
+}
+
